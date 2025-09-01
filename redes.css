@@ -1,0 +1,29 @@
+body{
+    text-align: center;
+}
+
+h1{
+    color: blue;
+}  
+p{
+    color: green;
+}    
+
+.button{
+    background-color: lightgreen;
+    border: none;
+    color: black;
+    padding: 10px 24px;
+    text-align: center;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+
+}
+.video{
+    text-align: center;
+    margin-top: 20px;
+
+}
+       
